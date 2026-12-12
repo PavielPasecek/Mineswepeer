@@ -45,5 +45,9 @@
             </Grid.ColumnDefinitions>
 
         </Grid>
+        <StackPanel Grid.ColumnSpan="3" Orientation="Horizontal">
+            <TextBlock x:Name="Miny" Width="360" FontSize="56" >Počet min:100</TextBlock>
+            <Button x:Name="Rezim" Width="360" FontSize="40" Click="Rezim_Click">Režim: Odkrývání</Button>
+        </StackPanel>
     </Grid>
 </Window>

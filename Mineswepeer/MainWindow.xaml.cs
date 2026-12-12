@@ -19,6 +19,7 @@ namespace Mineswepeer
     {
         List<Policko> policka;
         List<Mina> miny;
+        public bool Odkryvani = true;
         public MainWindow()
         {
             InitializeComponent();
@@ -43,6 +44,7 @@ namespace Mineswepeer
         {
             policka = new List<Policko>();
             miny = new List<Mina>();
+            Miny.Text = "Počet min: " + pocetmin;
             do
             {
                 int x = RandomNumberGenerator.GetInt32(10);
@@ -106,6 +108,12 @@ namespace Mineswepeer
                     }
                 }
             }
+        }
+
+        private void Rezim_Click(object sender, RoutedEventArgs e)
+        {
+            Odkryvani = !Odkryvani;
+            Rezim.Content = "Režim: " + (Odkryvani ? "Odkrývání" : "Vlajky");
         }
     }
 }
